@@ -9,7 +9,7 @@
 
 // Name of an existing Drive folder to put the form and sheet in.
 // Leave as is, or change it; if no folder of that name exists they stay in My Drive.
-var DRIVE_FOLDER_NAME = 'Wedding';
+var DRIVE_FOLDER_NAME = 'Wedding - Lucy & Jack';
 
 // These must match index.html exactly — they're what the website sends.
 var YES = "Yes - we can't wait to celebrate with you!";
