@@ -56,7 +56,8 @@
         <p class="place__label">The ceremony</p>
         <h3 class="place__name">St Mary Magdalene, Bolney</h3>
         <address class="place__address">
-          Church Lane, Bolney, West Sussex<br>
+          Church Lane, Bolney,<br>
+          West Sussex,<br>
           <span class="postcode">RH17 5QR</span>
         </address>
         <p class="linkline">
@@ -68,7 +69,7 @@
 
       <article class="place">
         <p class="place__label">Reception</p>
-        <h3 class="place__name">Fairoaks Farm</h3>
+        <h3 class="place__name">Fair Oak Farm</h3>
         <address class="place__address">
           Spithandle Lane, Wiston<br>
           Steyning, West Sussex<br>
@@ -86,12 +87,12 @@
        Google Sheet in our Drive. Until that's connected (see rsvp/README.md),
        pressing Send opens an email to us with the answers filled in instead. -->
   <section class="section rsvp" id="rsvp">
-    <p class="section__eyebrow">Please let us know if you can come</p>
+    <p class="section__eyebrow">Please let us know if you can attend</p>
     <h2 class="section__title">RSVP</h2>
 
     <form class="rsvp-form" id="rsvp-form" novalidate>
       <div class="field">
-        <label for="f-name">Name and surname</label>
+        <label for="f-name">Full name</label>
         <input id="f-name" name="name" type="text" autocomplete="name" required>
       </div>
 
@@ -120,7 +121,7 @@
 
         <p class="rsvp-form__group">Plus one, if applicable</p>
         <div class="field">
-          <label for="f-plus-name">Name and surname of plus one</label>
+          <label for="f-plus-name">Full name of plus one</label>
           <input id="f-plus-name" name="plusName" type="text" autocomplete="off">
         </div>
         <div class="field">
@@ -165,7 +166,7 @@
           </p>
           <p>
             <strong>Reception:</strong> from Bolney, you will head towards Wiston village &ndash;
-            a 20&ndash;30 minute drive to Fairoaks Farm for our reception. Parking is available
+            a 20&ndash;30 minute drive to Fair Oak Farm for our reception. Parking is available
             on site: please drive through the yard, past the barn and lawn, and there is a
             signposted parking field on the left. You are welcome to leave your car here
             overnight &ndash; please collect it by 10.30am the next morning.
@@ -196,7 +197,14 @@
             Our reception venue is in a remote location, so please make sure you pre-book a taxi
             home for the end of the night &ndash; do not rely on an Uber being available!
           </p>
-          <p>Firms we'd recommend: check back here closer to the date.</p>
+          <p>Local firms recommended by the venue:</p>
+          <ul>
+            <li><strong>Henfield Village Cars</strong> &ndash; <a class="plain" href="tel:01273491888">01273 491888</a> (up to 8 seaters)</li>
+            <li><strong>SPH Taxis</strong> &ndash; <a class="plain" href="tel:01903815151">01903 815151</a> (up to 6 seaters) &ndash; <a class="plain" href="mailto:sphtaxis@gmail.com">sphtaxis@gmail.com</a></li>
+            <li><strong>Arrow Taxi Group</strong> &ndash; <a class="plain" href="tel:01903212121">01903 212121</a> (up to 8 seaters)</li>
+            <li><strong>Ashington Taxi</strong> &ndash; <a class="plain" href="tel:01903891641">01903 891641</a></li>
+            <li><strong>Link Minibuses</strong> &ndash; <a class="plain" href="tel:01293972422">01293 972422</a></li>
+          </ul>
         </div>
       </div>
     </div>
@@ -247,7 +255,7 @@
       <div class="dl__item">
         <p class="dl__term">What about presents?</p>
         <div class="dl__desc">
-          <p>Your company is our main priority and we just want to celebrate with you on the day!</p>
+          <p>Your company is our main priority and we just want to celebrate with you on the day! If you really feel compelled, then please get in touch.</p>
         </div>
       </div>
 
@@ -371,7 +379,7 @@
 
       var attending = form.querySelector('input[name="attending"]:checked');
       if (!val("name")) return showError("Please tell us your name.", form.elements.name);
-      if (!attending) return showError("Please let us know if you can come.", form.querySelector('input[name="attending"]'));
+      if (!attending) return showError("Please let us know if you can attend.", form.querySelector('input[name="attending"]'));
       var coming = attending.value === "yes";
       var email = form.elements.email;
       if (coming && (!val("email") || !email.checkValidity()))

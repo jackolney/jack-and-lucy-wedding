@@ -26,11 +26,11 @@ function createRsvpForm() {
   // Same order as the website. Nothing is "required" here because the website
   // does the checking (and skips the later questions for people who can't come).
   var items = {
-    name:        form.addTextItem().setTitle('Name and surname'),
+    name:        form.addTextItem().setTitle('Full name'),
     attending:   form.addMultipleChoiceItem().setTitle('Are you able to attend?').setChoiceValues([YES, NO]),
     email:       form.addTextItem().setTitle('Email address'),
     dietary:     form.addParagraphTextItem().setTitle('Dietary requirements'),
-    plusName:    form.addTextItem().setTitle('Name and surname of plus one'),
+    plusName:    form.addTextItem().setTitle('Full name of plus one'),
     plusEmail:   form.addTextItem().setTitle('Email address of plus one'),
     plusDietary: form.addParagraphTextItem().setTitle("Plus one's dietary requirements"),
     other:       form.addParagraphTextItem().setTitle('Anything else we need to know, or any questions?')

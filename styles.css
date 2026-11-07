@@ -389,6 +389,7 @@ a.plain:hover, a.plain:focus-visible { color: var(--olive); border-bottom-color:
 .dl__desc { margin: 0; color: var(--ink); }
 .dl__desc p { margin: 0 0 0.6rem; }
 .dl__desc p:last-child { margin-bottom: 0; }
+.dl__desc ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
 
 /* --- Notes and flags ----------------------------------------------------- */
 .note {
