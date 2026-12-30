@@ -288,8 +288,7 @@ body {
 .order__what {
   font-family: var(--display);
   font-size: 1.25rem;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
   line-height: 1.3;
   color: var(--ink);
 }
@@ -300,6 +299,7 @@ body {
   color: var(--ink-quiet);
   margin-top: 0.2rem;
 }
+.order__after { margin: 1.5rem auto 0; text-align: center; }
 /* the transfer between church and barn reads as a move, not an event */
 .order__row--move { background: color-mix(in srgb, var(--paper-deep) 78%, transparent); }
 .order__row--move .order__what { color: var(--ink-quiet); }
