@@ -281,7 +281,7 @@ body {
   font-size: 1.1875rem;
   letter-spacing: 0.08em;
   color: var(--olive);
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: lining-nums tabular-nums;
   text-align: right;
   white-space: nowrap;
 }
