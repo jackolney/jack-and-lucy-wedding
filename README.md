@@ -25,10 +25,7 @@ Anything still undecided is marked in the page like this:
 It shows on the site as a small "to confirm" tag so guests know it isn't final.
 When you settle it, replace the text and delete that `<span>`.
 
-Nothing is currently marked to confirm. Things still to add later:
-
-- Taxi firms to recommend (Travel & Parking)
-- The schedule of the day (Timings)
+Nothing is currently marked to confirm.
 
 ## The RSVP form
 
